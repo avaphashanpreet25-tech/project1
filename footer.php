@@ -1,0 +1,1 @@
+All rights resderved with avaptech solutions

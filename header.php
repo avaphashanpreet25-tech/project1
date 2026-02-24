@@ -1,0 +1,1 @@
+<div class="loginbar"><a href='?page=login'>Login</a> |  <a href="?page=register"> Register</a></div>
